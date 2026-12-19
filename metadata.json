@@ -1,0 +1,6 @@
+{
+  "name": "TeamFinder – Find Your People. Build Your Ideas.",
+  "description": "A college student platform to find hackathon and project teammates with AI compatibility matching, skill gap analysis, realtime team workspaces, and gamified portfolios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
